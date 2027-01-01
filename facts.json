@@ -1,0 +1,6 @@
+[
+  {"id":"platform","text":"Alex built Python APIs and React interfaces for an analytics platform backed by PostgreSQL."},
+  {"id":"pipeline","text":"Alex developed Python pipelines to ingest and transform financial datasets."},
+  {"id":"testing","text":"Alex automated application tests and deployment with GitHub Actions."},
+  {"id":"agent","text":"Alex used an agent workflow to enrich public financial data from web sources."}
+]

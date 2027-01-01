@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Career Studio Demo",
+  "version": "1.0.0",
+  "description": "Local retrieval and editable field suggestions using fictional data.",
+  "permissions": ["activeTab", "scripting", "sidePanel"],
+  "host_permissions": ["http://127.0.0.1:8792/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Open Career Studio Demo"},
+  "side_panel": {"default_path": "panel.html"}
+}
